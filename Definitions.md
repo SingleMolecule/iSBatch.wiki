@@ -4,7 +4,7 @@ iSBatch - Definitions
 >Placeholder for definition.
 
 * Database
->Placeholder for definition.
+![Experiment](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Experiment.png?raw=true)
 
 * Experiment
 >Placeholder for definition.
