@@ -9,10 +9,10 @@ iSBatch - Definitions
 * ![Experiment](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Experiment.png?raw=true) Experiment
 >Placeholder for definition.
 
-* ![Experiment](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Sample.png?raw=true) Sample
+* ![Sample](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Sample.png?raw=true) Sample
 >Placeholder for definition.
 
-* ![Experiment](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/FieldOfView.png?raw=true) Field of View
+* ![Field of View](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/FieldOfView.png?raw=true) Field of View
 >Placeholder for definition.
 
 * ![File Node](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/File.png?raw=true) File Node
