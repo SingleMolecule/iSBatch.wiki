@@ -18,7 +18,7 @@ iSBatch expects a specific folder structure to work. A Field of view - FoV (repr
 
 A collection of Fields of View is called "Sample" ( ![Sample](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Sample.png?raw=true) ). You may thing of Samples like a collection of images acquired under the same conditions, e.g. laser intensity, exposure time;
 
-A collection of Samples defines an Experiment (![Experiment](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Experiment.png?raw=true). 
+A collection of Samples defines an Experiment (![Experiment](https://github.com/SingleMolecule/iSBatch/blob/master/src/build/classes/icons/Experiment.png?raw=true)). 
 
 ## Loading data
 
