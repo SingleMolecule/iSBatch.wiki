@@ -4,7 +4,8 @@
 
 The installation process is the same either using ImageJ or Fiji. Along the text, both will be referred as ImageJ.
 
-1 - Download the last version of [iSBatch](https://github.com/SingleMolecule/iSBatch/releases/download/v0.1-beta/ISBatch_.jar)
+1 - Download the last version of [iSBatch](https://github.com/SingleMolecule/iSBatch/releases/download/v0.1-beta/ISBatch_.jar).
+
 2 - Save it in your ImageJ Plugins folder (e.g. ...ImageJ/plugins/jar/).
 3a - Start ImageJ and you should see a new menu (Plugins>Single Molecule Biophysics>iSBatch)
 3b - If ImageJ is open, select on ImageJ panel Help>Refresh Menus
