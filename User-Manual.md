@@ -13,8 +13,7 @@ For ImageJ users:
 
 3b - If ImageJ is open, select on ImageJ panel Help>Refresh Menus
 
-For Fiji users:
-
+Fiji users can use the automatic installer. Instructions [here](http://singlemolecule.github.io/iSBatch/2015/05/isbatch-installation-for-fiji-users/).
 
 ***
 
